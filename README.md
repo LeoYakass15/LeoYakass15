@@ -20,7 +20,7 @@ I will publish at least one new project every week until December !
 - [Treasury Basis Trade](https://github.com/LeoYakass15/treasury_basis_trade): How leverage turns a 30bp Treasury basis into a big win or loss
 
 ## FX
-- [FX Smile Pricer](https://github.com/LeoYakass15/fx_smile_pricer): UR/USD barrier options priced on the volatility smile
+- [FX Smile Pricer](https://github.com/LeoYakass15/fx_smile_pricer): single and double barrier options on EUR/USD and USD/CAD, priced on the smile
 - [FX Hedging Tool](https://github.com/LeoYakass15/fx_hedging_tool): Excel/VBA forward, option, collar and TARF hedges for an exporter
 - [(LIVE) FX Carry Trade](https://github.com/LeoYakass15/g10_fx_carry_trade): G10 carry backtest since 2002, tracked live every week
 
