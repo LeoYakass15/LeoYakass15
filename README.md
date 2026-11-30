@@ -12,7 +12,7 @@ I will publish at least one new project every week until December !
 - [Short Volatility on the S&P 500](https://github.com/LeoYakass15/sp500_short_vol_backtest): Selling S&P 500 options since 2004, crashes included
 - [(LIVE)+(AI) VIX Futures Carry](https://github.com/LeoYakass15/live_vix_futures_carry): Short VIX futures in contango with an LLM news filter, tracked live every week
 - [Option Market Making](https://github.com/LeoYakass15/option_market_making): Avellaneda-Stoikov quotes on an equity call, inventory skew and delta hedging
-- [(LIVE)+(AI)LLM News Trading](https://github.com/LeoYakass15/live_llm_news_trading): Claude reads overnight news to trade S&P 500 stocks, tracked live every day
+- [(LIVE)+(AI) LLM News Trading](https://github.com/LeoYakass15/live_llm_news_trading): Claude reads overnight news to trade S&P 500 stocks, tracked live every day
 
 ## Rates
 - [CMS Steepener](https://github.com/LeoYakass15/cms_steepener): Goldman Sachs callable CMS steepener, priced with SABR and G2++
