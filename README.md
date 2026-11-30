@@ -11,7 +11,7 @@ I will publish at least one new project every week until December !
 - [Monte Carlo & Delta Hedging](https://github.com/LeoYakass15/monte_carlo_delta_hedging): Monte Carlo pricer and the cost of discrete hedging
 - [Short Volatility on the S&P 500](https://github.com/LeoYakass15/sp500_short_vol_backtest): Selling S&P 500 options since 2004, crashes included
 - [Option Market Making](https://github.com/LeoYakass15/option_market_making): Avellaneda-Stoikov quotes on an equity call, inventory skew and delta hedging
-- [(LIVE)(AI) VIX Futures Carry](https://github.com/LeoYakass15/live_vix_futures_carry): Short VIX futures in contango with an LLM news filter, tracked live every week
+- [(LIVE)+(AI) VIX Futures Carry](https://github.com/LeoYakass15/live_vix_futures_carry): Short VIX futures in contango with an LLM news filter, tracked live every week
 - Equity Dispersion Trading: soon
 
 ## Rates
