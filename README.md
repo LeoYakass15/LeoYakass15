@@ -23,7 +23,7 @@ I will publish at least one new project every week until December !
 ## FX
 - [FX Smile Pricer](https://github.com/LeoYakass15/fx_smile_pricer): single and double barrier options on EUR/USD and USD/CAD, priced on the smile
 - [FX Hedging Tool](https://github.com/LeoYakass15/fx_hedging_tool): Excel/VBA forward, option, collar and TARF hedges for an exporter
-- [(LIVE)+(AI) FX Carry Trade](https://github.com/LeoYakass15/g10_fx_carry_trade): G10 carry backtest since 2002, tracked live every week
+- [(LIVE)+(AI) FX Carry Trade](https://github.com/LeoYakass15/g10_fx_carry_trade): G10 carry with an AI read of central banks, tracked live every week
 - [(AI) FED and ECB Meetings](https://github.com/LeoYakass15/fed_ecb_meetings): Trading the Fed/ECB divergence with yields and AI-read central bank tone
 
 ## Credit
