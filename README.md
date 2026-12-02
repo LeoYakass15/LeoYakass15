@@ -15,6 +15,7 @@ I will publish at least one new project every week until December !
 - [(LIVE)+(AI) LLM News Trading](https://github.com/LeoYakass15/live_llm_news_trading): Claude reads overnight news to trade S&P 500 stocks, tracked live every day
 - [Lazy Prices](https://github.com/LeoYakass15/lazy_prices): 48,000 SEC filings read with NLP, embeddings and an LLM
 - [Gamma Scalping S&P500](https://github.com/LeoYakass15/gamma_scalping_spx): delta-hedged straddles, where the vol premium sits
+- [Heston Calibration on the S&P 500](https://github.com/LeoYakass15/spx_heston_calibration): Heston fitted to the Bloomberg SPX surface, and what it changes for a barrier
 
 ## Rates
 - [CMS Steepener](https://github.com/LeoYakass15/cms_steepener): Goldman Sachs callable CMS steepener, priced with SABR and G2++
