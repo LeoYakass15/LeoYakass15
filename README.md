@@ -22,6 +22,7 @@ I will publish at least one new project every week until December !
 - [Callable Fixed Rate Note](https://github.com/LeoYakass15/callable_fixed_rate_notes): Goldman Sachs 2035 callable note on a Hull-White tree
 - [IR Hedging Tool](https://github.com/LeoYakass15/ir_hedging_tool): Excel/VBA swap, cap and collar hedges for a corporate loan
 - [Treasury Basis Trade](https://github.com/LeoYakass15/treasury_basis_trade): How leverage turns a 30bp Treasury basis into a big win or loss
+- [US Treasury Curve PCA](https://github.com/LeoYakass15/yield_curve_pca): A PCA-hedged 2s5s10s butterfly run like a relative value fund
 
 ## FX
 - [FX Smile Pricer](https://github.com/LeoYakass15/fx_smile_pricer): single and double barrier options on EUR/USD and USD/CAD, priced on the smile
