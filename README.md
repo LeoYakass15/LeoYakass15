@@ -16,6 +16,7 @@ I will publish at least one new project every week until December !
 - [Lazy Prices](https://github.com/LeoYakass15/lazy_prices): 48,000 SEC filings read with NLP, embeddings and an LLM
 - [Gamma Scalping S&P500](https://github.com/LeoYakass15/gamma_scalping_spx): delta-hedged straddles, where the vol premium sits
 - [Heston Calibration on the S&P 500](https://github.com/LeoYakass15/spx_heston_calibration): Heston fitted to the Bloomberg SPX surface, and what it changes for a barrier
+- [Equity Dispersion Trading](https://github.com/LeoYakass15/dispersion_trade): Selling S&P 500 implied correlation against its 10 largest stocks since 2009
 
 ## Rates
 - [CMS Steepener](https://github.com/LeoYakass15/cms_steepener): Goldman Sachs callable CMS steepener, priced with SABR and G2++
