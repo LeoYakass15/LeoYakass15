@@ -42,7 +42,7 @@ I will publish at least one new project every week until December !
 ## Commodities
 - [Commodities Hedging Tool](https://github.com/LeoYakass15/commo_hedging_tool): Excel/VBA jet fuel hedges for an airline
 - [(LIVE) Commodity Carry Trade](https://github.com/LeoYakass15/live_commodity_carry): Long backwardation/Short contango on 10 futures, tracked live every week
-[Brent/WTI Pairs Trading](https://github.com/LeoYakass15/brent_wti_pairs_trading): cointegration and a Kalman filter hedge ratio on 26 years of oil prices
+- [Brent/WTI Pairs Trading](https://github.com/LeoYakass15/brent_wti_pairs_trading): cointegration and a Kalman filter hedge ratio on 26 years of oil prices
 
 ## Multi-Asset
 - [(LIVE) Futures Trend Following](https://github.com/LeoYakass15/live_futures_trend_following): Trend following on 8 futures, tracked live every week
