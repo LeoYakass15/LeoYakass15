@@ -48,6 +48,7 @@ I will publish at least one new project every week until December !
 - [(LIVE)+(AI) Sector Momentum](https://github.com/LeoYakass15/live_sector_momentum): Long/short US momentum filtered by LLM news, tracked live every week
 - [Market Making Game Bot](https://github.com/LeoYakass15/market_making_game_bot): Bayesian quotes against informed traders
 - [Global Macro Dashboard](https://github.com/LeoYakass15/macro_dashboard_vba): Excel/VBA one-page macro monitor for the US, euro area, Japan and China
+- [Risk Model & Sizing](https://github.com/LeoYakass15/risk_model_sizing): Risk parity book with a vol target and pod-style drawdown stops on 12 ETFs
 ---
 
 Please feel free to reach out to me:
