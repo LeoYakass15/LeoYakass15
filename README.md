@@ -46,6 +46,7 @@ I will publish at least one new project every week until December !
 - [(LIVE) Futures Trend Following](https://github.com/LeoYakass15/live_futures_trend_following): Trend following on 8 futures, tracked live every week
 - [(LIVE)+(AI) Sector Momentum](https://github.com/LeoYakass15/live_sector_momentum): Long/short US momentum filtered by LLM news, tracked live every week
 - [Market Making Game Bot](https://github.com/LeoYakass15/market_making_game_bot): Bayesian quotes against informed traders
+- [Global Macro Dashboard](https://github.com/LeoYakass15/macro_dashboard_vba): Excel/VBA one-page macro monitor for the US, euro area, Japan and China
 ---
 
 Please feel free to reach out to me:
